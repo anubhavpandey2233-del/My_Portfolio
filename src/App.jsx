@@ -1,11 +1,18 @@
 import { useState } from 'react'
-import { FaCircle } from "react-icons/fa";
-import './App.css';
+import Header from './component/Header';
 
 function App() {
 
 
   return (
+
+
+    <>
+      <Header />
+
+    </>
+
+    
     // <>
     //   <h1 className='text-2xl text-center font-bold    mt-4'>
     //     Portfolio
@@ -125,25 +132,25 @@ function App() {
 
 
 
-    <>
-      <div className='w-full  flex flex-nowrap'>
-        <div className='border ml-2 bg-red-100 Product-1'>
-          <img src="src/assets/images/app.png" alt="" />
-        </div>
+    // <>
+    //   <div className='w-full  flex flex-nowrap'>
+    //     <div className='border ml-2 bg-red-100 Product-1'>
+    //       <img src="src/assets/images/app.png" alt="" />
+    //     </div>
 
-        <div className='border ml-2 bg-green-100 Product-2'>
-          <img src="src/assets/images/app.png" alt="" />
-        </div>
+    //     <div className='border ml-2 bg-green-100 Product-2'>
+    //       <img src="src/assets/images/app.png" alt="" />
+    //     </div>
 
-        <div className='border ml-2 bg-blue-100 Product-3'>
-          <img src="src/assets/images/app.png" alt="" />
-        </div>
+    //     <div className='border ml-2 bg-blue-100 Product-3'>
+    //       <img src="src/assets/images/app.png" alt="" />
+    //     </div>
 
-        <div className='border ml-2 bg-gray-100 Product-4'>
-          <img src="src/assets/images/app.png" alt="" />
-        </div>
-      </div>
-    </>
+    //     <div className='border ml-2 bg-gray-100 Product-4'>
+    //       <img src="src/assets/images/app.png" alt="" />
+    //     </div>
+    //   </div>
+    // </>
 
   )
 }
