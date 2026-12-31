@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import Header from './component/Header';
+import Home from './container/Home';
 
 function App() {
 
@@ -8,8 +8,8 @@ function App() {
 
 
     <>
-      <Header />
-
+      <Home />
+      
     </>
 
     

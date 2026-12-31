@@ -15,7 +15,7 @@ function Header(props) {
 
     return (
 
-        <div className={theme ? 'dark' : ''}>
+        <div className={theme ? 'dark ' : ''}>
             <header className='dark:text-white dark:bg-black py-10 '>
 
 
@@ -55,7 +55,7 @@ function Header(props) {
                                 </a>
                         }
 
-                        <a href='#' className='hidden lg:inline-block py-2 px-4 rounded-[20px] bg-[#3F5C64] font-bold text-white items-center'>
+                        <a href='#' className='hidden lg:inline-block py-2 px-4 rounded-[20px] bg-[#526D52] font-bold text-white items-center'>
                             Book a free call
                             <span className='inline-block rotate-45 ml-1 text-[12px]'> <i class="fa-solid fa-arrow-up"></i></span>
                         </a>
@@ -63,7 +63,7 @@ function Header(props) {
 
                         <nav className={`
                                 transition duration-300
-                                ${menuOpen ? 'translate-x-0' : 'translate-x-full'}  bg-[#3F5C64] w-1/2 h-full fixed top-0 right-0
+                                ${menuOpen ? 'translate-x-0' : 'translate-x-full'}  bg-[#526D52] w-1/2 h-full fixed top-0 right-0
                             `}>
 
                             <a href="#" className='text-white p-6 inline-block float-right' onClick={() => setMenuOpen(false)}>
