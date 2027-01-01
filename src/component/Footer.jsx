@@ -116,6 +116,7 @@ function Footer() {
 
                 <div className="border-t border-[#B9CCB9] dark:border-[#405343] pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-center">
 
+
                     <p className="text-sm text-[#596B59] dark:text-gray-300">
                         © 2027 Palak Pandey. All Rights Reserved.
                     </p>
