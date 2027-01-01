@@ -20,19 +20,19 @@ function Header(props) {
 
 
 
-                <div className="container mx-auto flex justify-between items-center">
+                <div className="container mx-auto flex justify-between items-center lg:px-6">
                     <div className='space-x-1'>
-                        <span className='inline-block w-8 h-8 rounded-full bg-black text-white dark:bg-white dark:text-black py-1 px-[6px] font-bold'>
+                        <span className='inline-block w-12 h-12 rounded-full text-[20px] bg-[#3D523D] text-white dark:bg-white dark:text-black py-2 px-[12px] font-bold'>
                             PP
                         </span>
-                        <span className='font-bold'>Palak Pandey</span>
+                        <span className='font-black text-[#3D523D] text-[18px] dark:text-white transition duration-300'>Palak Pandey</span>
                     </div>
 
                     <nav className='hidden lg:block'>
                         <ul className='gap-8 flex'  >
                             {
                                 menuItem?.map((v, i) => (
-                                    <li>
+                                    <li className='text-[#3D523D] font-semibold dark:text-white'>
                                         <a href={v.href}>{v.name}</a>
                                     </li>
                                 ))
@@ -64,7 +64,7 @@ function Header(props) {
                         <nav className={`
                                 transition duration-300
                                 ${menuOpen ? 'translate-x-0' : 'translate-x-full'}  bg-[#526D52] w-1/2 h-full fixed top-0 right-0
-                            `}>
+                          `}>
 
                             <a href="#" className='text-white p-6 inline-block float-right' onClick={() => setMenuOpen(false)}>
                                 <i class="fa-solid fa-xmark"></i>
