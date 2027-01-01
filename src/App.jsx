@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Home from './component/Home';
 import Header from './component/Header';
+import Footer from './component/Footer';
 
 function App() {
 
@@ -11,6 +12,7 @@ function App() {
     <>
      <Header />
       <Home />
+      <Footer/>
       
     </>
 
