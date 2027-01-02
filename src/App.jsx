@@ -1,7 +1,6 @@
 import { useState } from 'react'
-import Home from './component/Home';
-import Header from './component/Header';
-import Footer from './component/Footer';
+import { Route, Routes } from 'react-router';
+import UserRoutes from './routes/UserRoutes';
 
 function App() {
 
@@ -10,9 +9,11 @@ function App() {
 
 
     <>
-     <Header />
-      <Home />
-      <Footer/>
+      <Routes>
+          <Route path='/*' element={<UserRoutes/>}/>
+      </Routes>
+
+     
       
     </>
 

@@ -10,8 +10,7 @@ function Footer() {
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10">
 
-                    {/* Logo & About */}
-
+                    
                     <div>
 
                         <div className="flex items-center gap-3 mb-5">
@@ -34,7 +33,7 @@ function Footer() {
                     </div>
 
 
-                    {/* Quick Links */}
+                 
 
                     <div>
 
@@ -45,31 +44,31 @@ function Footer() {
                         <ul className="space-y-3 text-[#596B59] dark:text-gray-300">
 
                             <li>
-                                <a href="#home" className="hover:text-[#719675] transition">
+                                <a href="#home" className="hover:text-[#719675] ">
                                     Home
                                 </a>
                             </li>
 
                             <li>
-                                <a href="#about" className="hover:text-[#719675] transition">
+                                <a href="#about" className="hover:text-[#719675] ">
                                     About
                                 </a>
                             </li>
 
                             <li>
-                                <a href="#skills" className="hover:text-[#719675] transition">
+                                <a href="#skills" className="hover:text-[#719675] ">
                                     Skills
                                 </a>
                             </li>
 
                             <li>
-                                <a href="#projects" className="hover:text-[#719675] transition">
+                                <a href="#projects" className="hover:text-[#719675] ">
                                     Projects
                                 </a>
                             </li>
 
                             <li>
-                                <a href="#contact" className="hover:text-[#719675] transition">
+                                <a href="#contact" className="hover:text-[#719675] ">
                                     Contact
                                 </a>
                             </li>
@@ -93,15 +92,15 @@ function Footer() {
 
                         <div className="flex gap-3">
 
-                            <a href="#" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] hover:-translate-y-1 transition">
+                            <a href="https://github.com/anubhavpandey2233-del" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] hover:-translate-y-1">
                                 <i className="fa-brands fa-github"></i>
                             </a>
 
-                            <a href="#" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] hover:-translate-y-1 transition">
+                            <a href="https://www.linkedin.com/in/palak-pandey-0a6b11448/" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] hover:-translate-y-1">
                                 <i className="fa-brands fa-linkedin-in"></i>
                             </a>
 
-                            <a href="#" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] hover:-translate-y-1 transition">
+                            <a href="#" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] hover:-translate-y-1">
                                 <i className="fa-brands fa-instagram"></i>
                             </a>
 

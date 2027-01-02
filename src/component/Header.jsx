@@ -1,15 +1,20 @@
 import React, { useState } from 'react';
+import { Link, useNavigate } from 'react-router';
+import { HashLink } from 'react-router-hash-link';
 
 function Header(props) {
 
     const [theme, setTheme] = useState(false)
     const [menuOpen, setMenuOpen] = useState(false)
 
+    // const navigate=useNavigate()
+
     const menuItem = [
-        { name: 'Work', navigate: '#' },
-        { name: 'Service', navigate: '#' },
-        { name: 'Process', navigate: '#' },
-        { name: 'About', navigate: '#' },
+        { name: 'About', navigate: '/#about' },
+        { name: 'Contact', navigate: '/#contacts' },
+        { name: 'Skills', navigate: '/#skills' },
+        { name: 'Projects', navigate: '/#projects' },
+
     ]
 
 
@@ -17,8 +22,6 @@ function Header(props) {
 
         <div className={theme ? 'dark ' : ''}>
             <header className='dark:text-white dark:bg-black py-10 '>
-
-
 
                 <div className="container mx-auto flex justify-between items-center lg:px-6">
                     <div className='space-x-1'>
@@ -33,7 +36,7 @@ function Header(props) {
                             {
                                 menuItem?.map((v, i) => (
                                     <li className='text-[#3D523D] font-semibold dark:text-white'>
-                                        <a href={v.href}>{v.name}</a>
+                                        <HashLink smooth to={v.navigate}>{v.name}</HashLink>
                                     </li>
                                 ))
                             }
@@ -55,9 +58,9 @@ function Header(props) {
                                 </a>
                         }
 
-                        <a href='#' className='hidden lg:inline-block py-2 px-4 rounded-[20px] bg-[#526D52] font-bold text-white items-center'>
-                            Book a free call
-                            <span className='inline-block rotate-45 ml-1 text-[12px]'> <i class="fa-solid fa-arrow-up"></i></span>
+                        <a href='src/assets/resume/PALAK PANDEY (1).pdf' download="Palak Resume" className='hidden lg:inline-block py-2 px-4 rounded-[20px] bg-[#526D52] font-bold text-white items-center'>
+                            Resume
+                            <span className='inline-block  ml-1 text-[15px]'><i class="fa-regular fa-circle-down"></i></span>
                         </a>
 
 
@@ -80,9 +83,9 @@ function Header(props) {
                                 }
                             </ul>
 
-                            <a href='#' className=' lg:inline-block py-2 px-4 rounded-[20px] bg-white font-bold text-black items-center m-4'>
-                                Book a free call
-                                <span className='inline-block rotate-45 ml-1 text-[12px]'> <i class="fa-solid fa-arrow-up"></i></span>
+                            <a href='src/assets/resume/PALAK PANDEY (1).pdf' download="Palak Resume" className=' lg:inline-block py-2 px-4 rounded-[20px] bg-white font-bold text-black items-center m-4'>
+                                Resume
+                                <span className='inline-block  ml-1 text[15px]'> <i class="fa-regular fa-circle-down"></i></span>
                             </a>
 
                         </nav>

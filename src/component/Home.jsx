@@ -1,10 +1,11 @@
 import React from 'react';
+import { HashLink } from 'react-router-hash-link';
 
 function Home(props) {
     return (
         <>
             <main>
-                <section className='hero w-full min-h-screen bg-[#D9E8DA] p-4 sm:p-6 lg:p-8'>
+                <section className='hero w-full min-h-screen bg-[#D9E8DA] p-4 sm:p-6 lg:p-8' id='about' elementId="about">
 
                     <div className='container mx-auto'>
                         <div className="w-full overflow-hidden relative z-0">
@@ -79,7 +80,7 @@ function Home(props) {
 
 
                                 <div className="border-t border-[#B9CCB9] py-5 flex items-center gap-5">
-                                    <div className="w-16 h-16 shrink-0 rounded-2xl text-blue-700 bg-[#C7DCC8] flex items-center justify-center text-3xl">
+                                    <div className="w-16 h-16 shrink-0 rounded-2xl text-blue-500 bg-[#C7DCC8] flex items-center justify-center text-3xl">
                                         <i class="fa-brands fa-react"></i>
                                     </div>
 
@@ -149,7 +150,7 @@ function Home(props) {
                 </section>
 
 
-                <section className='pb-10'>
+                <section className='pb-10' id='projects' elementId="projects">
                     <div className='container lg:p-8 mx-auto m-4'>
 
 
@@ -297,7 +298,7 @@ function Home(props) {
 
 
 
-                <section>
+                <section  id='skills' elementId="skills">
                     <div>
                         <div className="container mx-auto">
                             <h1 className='text-center mt-9 font-black text-4xl sm:text-5xl md:text-6xl lg:text-[70px] text-[#3D523D]'>
@@ -308,7 +309,7 @@ function Home(props) {
                                 Continuously exploring new technologies and turning ideas into meaningful digital experiences.
                             </h3>
 
-                            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 m-8 lg:gap-8">
+                            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6  lg:gap-8">
 
                                 {/* Frontend */}
 
@@ -336,6 +337,21 @@ function Home(props) {
                                         </div>
 
                                         <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/js.webp" alt="JavaScript" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">JavaScript</span>
+                                        </div>
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/bootstrap.png" alt="Bootstrap" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Bootstrap 5</span>
+                                        </div>
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/tailwind.webp" alt="Bootstrap" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Tailwind Css</span>
+                                        </div>
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
                                             <img src="src/assets/images/html.png" alt="HTML5" className="w-6 h-6 object-contain" />
                                             <span className="font-semibold text-[#3D523D] dark:text-white">HTML5</span>
                                         </div>
@@ -345,15 +361,9 @@ function Home(props) {
                                             <span className="font-semibold text-[#3D523D] dark:text-white">CSS3</span>
                                         </div>
 
-                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
-                                            <img src="src/assets/images/js.webp" alt="JavaScript" className="w-6 h-6 object-contain" />
-                                            <span className="font-semibold text-[#3D523D] dark:text-white">JavaScript</span>
-                                        </div>
 
-                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
-                                            <img src="src/assets/images/bootstrap.png" alt="Bootstrap" className="w-6 h-6 object-contain" />
-                                            <span className="font-semibold text-[#3D523D] dark:text-white">Bootstrap 5</span>
-                                        </div>
+
+
 
                                     </div>
                                 </div>
@@ -380,76 +390,139 @@ function Home(props) {
                                         </div>
 
                                         <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/socket.png" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Socket.io</span>
+                                        </div>
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/jsonwebtoken.webp" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Json Web Token</span>
+                                        </div>
+
+
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/nodemailer.png" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Node Mailer</span>
+                                        </div>
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/twilio.svg" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Twilio</span>
+                                        </div>
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/passport.png" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Passport Js</span>
+                                        </div>
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/razorpay.png" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Razorpay</span>
+                                        </div>
+
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/multer.png" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Multer</span>
+                                        </div>
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/pdfmake.png" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">PdfMake</span>
+                                        </div>
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/cloudinary.webp" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Cloudinary</span>
+                                        </div>
+
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/bcryptjs.png" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Bcryptjs</span>
+                                        </div>
+
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/swagger.png" alt="MongoDB" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Swagger</span>
+                                        </div>
+
+
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div className="container mx-auto">
+                            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 mt-8">
+
+                                {/* Database Management */}
+
+                                <div className="border border-[#A9C1AA] dark:border-[#526D52] rounded-2xl p-5 sm:p-7 bg-[#EDF4ED] dark:bg-[#202B23] hover:shadow-xl transition duration-300">
+
+                                    <h2 className="text-2xl sm:text-3xl font-black text-center text-[#3D523D] dark:text-white mb-8">
+                                        Database Management
+                                    </h2>
+
+                                    <div className="flex flex-wrap justify-center gap-3">
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
                                             <img src="src/assets/images/mongodb.svg" alt="MongoDB" className="w-6 h-6 object-contain" />
                                             <span className="font-semibold text-[#3D523D] dark:text-white">MongoDB</span>
                                         </div>
 
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/mysql.png" alt="MySQL" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">MySQL</span>
+                                        </div>
+
                                     </div>
+
+                                </div>
+
+
+                                {/* Cloud & DevOps */}
+
+                                <div className="border border-[#A9C1AA] dark:border-[#526D52]  rounded-2xl p-5 sm:p-7 bg-[#EDF4ED] dark:bg-[#202B23] hover:shadow-xl transition duration-300">
+
+                                    <h2 className="text-2xl sm:text-3xl font-black text-center text-[#3D523D] dark:text-white mb-8">
+                                        Cloud & DevOps
+                                    </h2>
+
+                                    <div className="flex flex-wrap justify-center gap-3">
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/git.webp" alt="Git" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Git & GitHub</span>
+                                        </div>
+
+                                        <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
+                                            <img src="src/assets/images/vercel.svg" alt="Vercel" className="w-6 h-6 object-contain" />
+                                            <span className="font-semibold text-[#3D523D] dark:text-white">Vercel</span>
+                                        </div>
+
+                                    </div>
+
                                 </div>
 
                             </div>
-
                         </div>
 
-                        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 m-8 lg:gap-8 mt-8">
 
-                            {/* Database Management */}
-
-                            <div className="border border-[#A9C1AA] dark:border-[#526D52] rounded-2xl p-5 sm:p-7 bg-[#EDF4ED] dark:bg-[#202B23] hover:shadow-xl transition duration-300">
-
-                                <h2 className="text-2xl sm:text-3xl font-black text-center text-[#3D523D] dark:text-white mb-8">
-                                    Database Management
-                                </h2>
-
-                                <div className="flex flex-wrap justify-center gap-3">
-
-                                    <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
-                                        <img src="src/assets/images/mongodb.svg" alt="MongoDB" className="w-6 h-6 object-contain" />
-                                        <span className="font-semibold text-[#3D523D] dark:text-white">MongoDB</span>
-                                    </div>
-
-                                    <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
-                                        <img src="src/assets/images/mysql.png" alt="MySQL" className="w-6 h-6 object-contain" />
-                                        <span className="font-semibold text-[#3D523D] dark:text-white">MySQL</span>
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-
-                            {/* Cloud & DevOps */}
-
-                            <div className="border border-[#A9C1AA] dark:border-[#526D52]  rounded-2xl p-5 sm:p-7 bg-[#EDF4ED] dark:bg-[#202B23] hover:shadow-xl transition duration-300">
-
-                                <h2 className="text-2xl sm:text-3xl font-black text-center text-[#3D523D] dark:text-white mb-8">
-                                    Cloud & DevOps
-                                </h2>
-
-                                <div className="flex flex-wrap justify-center gap-3">
-
-                                    <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
-                                        <img src="src/assets/images/git.webp" alt="Git" className="w-6 h-6 object-contain" />
-                                        <span className="font-semibold text-[#3D523D] dark:text-white">Git & GitHub</span>
-                                    </div>
-
-                                    <div className="flex items-center gap-2 border border-[#B9CCB9] rounded-xl px-4 py-3 bg-white dark:bg-[#26332A] hover:bg-[#D9E8DA] transition">
-                                        <img src="src/assets/images/vercel.svg" alt="Vercel" className="w-6 h-6 object-contain" />
-                                        <span className="font-semibold text-[#3D523D] dark:text-white">Vercel</span>
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                        </div>
 
                     </div>
                 </section>
 
 
+                {/* -----------------------------Contact Us-------------------------------- */}
 
-                <section className="py-16 sm:py-20 px-4 sm:px-8 bg-[#D9E8DA] dark:bg-[#171C19] mt-10">
+
+                <section className="py-16 sm:py-20 px-4 sm:px-8 bg-[#D9E8DA] dark:bg-[#171C19] mt-10" id='contacts' elementId="contacts">
 
                     <div className="container mx-auto">
 
@@ -472,7 +545,7 @@ function Home(props) {
 
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
 
-                            {/* Left Side */}
+                        
 
                             <div className="bg-[#EDF4ED] dark:bg-[#202B23] rounded-3xl p-6 sm:p-10 border border-[#B9CCB9] dark:border-[#405343]">
 
@@ -486,7 +559,7 @@ function Home(props) {
                                     Feel free to reach out!
                                 </p>
 
-                                
+
 
                                 <div className="flex items-center gap-4 mb-7">
 
@@ -507,7 +580,7 @@ function Home(props) {
                                 </div>
 
 
-                               
+
 
                                 <div className="flex items-center gap-4 mb-7">
 
@@ -528,7 +601,7 @@ function Home(props) {
                                 </div>
 
 
-                               
+
 
                                 <div className="flex items-center gap-3 border border-[#A9C1AA] dark:border-[#526D52] rounded-full px-5 py-3 w-fit mt-10">
 
@@ -541,7 +614,7 @@ function Home(props) {
                                 </div>
 
 
-                                
+
 
                                 <div className="mt-10">
 
@@ -551,16 +624,20 @@ function Home(props) {
 
                                     <div className="flex gap-4">
 
-                                        <a href="#" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] transition">
+                                        <a href="https://github.com/anubhavpandey2233-del" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] ">
                                             <i className="fa-brands fa-github"></i>
                                         </a>
 
-                                        <a href="#" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] transition">
+                                        <a href="https://www.linkedin.com/in/palak-pandey-0a6b11448" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] ">
                                             <i className="fa-brands fa-linkedin-in"></i>
                                         </a>
 
-                                        <a href="#" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] transition">
+                                        <a href="#" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] ">
                                             <i className="fa-brands fa-instagram"></i>
+                                        </a>
+
+                                        <a href="https://wa.me/+917388928   500" className="w-11 h-11 rounded-xl bg-[#3D523D] text-white flex items-center justify-center text-xl hover:bg-[#719675] ">
+                                            <i className="fa-brands fa-whatsapp"></i>
                                         </a>
 
                                     </div>
@@ -570,7 +647,7 @@ function Home(props) {
                             </div>
 
 
-                          
+
 
                             <div className="bg-white dark:bg-[#202B23] rounded-3xl p-6 sm:p-10 border border-[#B9CCB9] dark:border-[#405343]">
 
